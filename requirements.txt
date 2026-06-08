@@ -1,0 +1,12 @@
+selenium>=4.15
+beautifulsoup4>=4.12
+webdriver-manager>=4.0
+requests>=2.31
+lxml>=4.9
+python-dotenv>=1.0
+tqdm>=4.66
+nltk>=3.8
+torch>=2.2
+transformers>=4.40
+scikit-learn>=1.4
+accelerate>=0.30

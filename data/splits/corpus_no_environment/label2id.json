@@ -1,0 +1,23 @@
+{
+  "label2id": {
+    "economics": 0,
+    "health": 1,
+    "politics": 2,
+    "sports": 3,
+    "technology": 4
+  },
+  "labels": [
+    "economics",
+    "health",
+    "politics",
+    "sports",
+    "technology"
+  ],
+  "source_corpus": "/Users/scd/Downloads/FYP 2/data/cleaned/corpus_cleaned_no_environment.jsonl",
+  "random_state": 42,
+  "counts": {
+    "train": 4115,
+    "val": 2430,
+    "test": 2431
+  }
+}
